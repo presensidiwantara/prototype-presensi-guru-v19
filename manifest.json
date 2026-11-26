@@ -1,0 +1,27 @@
+{
+  "name": "Presensi Guru - SMP N 1 Mekarjaya",
+  "short_name": "Presensi Guru",
+  "description": "Aplikasi Presensi Digital Guru SMP N 1 Mekarjaya berbasis PWA dengan dukungan mode offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F172A",
+  "theme_color": "#1E3A8A",
+  "lang": "id-ID",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./assets/logo-sekolah.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/logo-sekolah.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
